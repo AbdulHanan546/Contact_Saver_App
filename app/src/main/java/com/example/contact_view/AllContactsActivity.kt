@@ -21,6 +21,16 @@ import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import java.util.*
 
+// making the comment
+
+
+
+
+
+
+
+
+
 class AllContactsActivity : AppCompatActivity(), ContactAdapter.OnContactActionListener {
 
     private lateinit var etSearch: EditText
